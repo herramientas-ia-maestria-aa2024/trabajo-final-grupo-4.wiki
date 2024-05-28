@@ -24,15 +24,16 @@ En este trabajo se utilizó dos datasets que incluyen información académica y 
 
 Para el proyecto se han realizado los siguientes pasos:
 
-1.	Preprocesamiento de datos: limpieza y preparación de los datos, incluyendo la detección de codificaciones, eliminación de filas mal formateadas, y división de columnas para una mejor manipulación.
-2.	Creación de nuevas columnas: se crearon cinco columnas para complementar el análisis que fueron:
+**1. Preprocesamiento de datos:** limpieza y preparación de los datos, incluyendo la detección de codificaciones, eliminación de filas mal formateadas, y división de columnas para una mejor manipulación.
+
+**2. Creación de nuevas columnas:** se crearon cinco columnas para complementar el análisis que fueron:
 * Modalidad: se agregó información sobre la modalidad educativa de cada institución.
 * Jornada: información sobre el tipo de jornada escolar.
 * Acceso_Edificio: datos sobre la accesibilidad física de las instalaciones.
 * Promovidos: cantidad de estudiantes promovidos cada año.
 * Abandono: cantidad de estudiantes que abandonaron.
 
-3.	Fusión de datos
+**3.	Fusión de datos**
 * Merge de datasets, se combinaron los datasets con formato .csv y .sql con base a las claves primarias Anio_lectivo y AMIE (identificación de cada institución educativa.
 * Se agruparon datos por provincias y años.
 
@@ -57,9 +58,9 @@ Gráfico de barras (Matplotlib): muestra la cantidad total de estudiantes por pr
 
 ![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo-4/assets/7896915/a03f3ebf-4078-497d-97e1-689cfdc093b2)
 
-**Figura 2:** Relación entre estudiantes promovidos y que abandonaron
+**Figura2:** Relación entre estudiantes promovidos y que abandonaron
 
-**Hallazgos: **
+**Hallazgos:**
 * La mayoría de los puntos están concentrados cerca del origen, indicando que para muchos registros hay un número bajo tanto de estudiantes promovidos como de estudiantes que abandonaron.
 * A medida que aumenta el número de estudiantes promovidos, se observa una dispersión más amplia en el número de estudiantes que abandonaron. Esto sugiere que en entornos donde hay más estudiantes promovidos, también puede haber más variabilidad en el número de abandonos.
 * No parece haber una tendencia clara o lineal en el gráfico, lo que podría indicar que no hay una relación directa y simple entre el número de estudiantes promovidos y los que abandonan. Sin embargo, hay una leve tendencia a que los abandonos aumenten con el aumento de promovidos en algunos casos.
@@ -91,7 +92,7 @@ Gráfico de barras (Matplotlib): muestra la cantidad total de estudiantes por pr
 
 ![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo-4/assets/7896915/c447235f-8008-441d-a8f5-b69cbda60000)
  
-**Figura  5: **Abandono por año lectivo
+**Figura  5:** Abandono por año lectivo
 
 **Hallazgos:**
 * Hay una tendencia general a la baja en el número de abandonos a lo largo de los años, iniciando con un pico en 2010-2011.
@@ -105,20 +106,22 @@ Gráfico de barras (Matplotlib): muestra la cantidad total de estudiantes por pr
 **Figura  6:** Estudiantes promovidos por provincia
 
 **Hallazgos:**
+
 * Existe una notable diferencia en el número de estudiantes promovidos entre las provincias. Guayas y Pichincha muestran cantidades significativamente más altas en comparación con otras provincias.
 * Las provincias con grandes centros urbanos (Guayas y Pichincha) tienen un número mucho mayor de estudiantes promovidos, se podría asumir que refleja mayores poblaciones y posiblemente mejor acceso a recursos educativos.
 * Provincias como Galápagos y Zamora Chinchipe muestran las cantidades más bajas de estudiantes promovidos, lo que podría indicar menores poblaciones estudiantiles o desafíos particulares en estos entornos.
 
 **5.	CONCLUSIONES**
 
-•	La utilización de herramientas de IA como pandas para el procesamiento de datos y Matplotlib, Bokeh y Pywalker para la visualización ha demostrado ser eficiente en el manejo de grandes volúmenes de datos educativos que tenemos en los data sets. Este tipo de herramientas nos pueden facilitar la identificación de tendencias clave y la toma de decisiones basada en datos. A través de estas herramientas hemos podido para esta aplicación, extraer información sobre promociones, abandonos y la distribución de estudiantes por provincias y años.
-•	El análisis que se realizó mostró varios hallazgos como se muestran en cada gráfica, así hubo variabilidad significativa en los patrones educativos entre provincias.
- 
+* La utilización de herramientas de IA como pandas para el procesamiento de datos y Matplotlib, Bokeh y Pywalker para la visualización ha demostrado ser eficiente en el manejo de grandes volúmenes de datos educativos que tenemos en los data sets. Este tipo de herramientas nos pueden facilitar la identificación de tendencias clave y la toma de decisiones basada en datos. A través de estas herramientas hemos podido para esta aplicación, extraer información sobre promociones, abandonos y la distribución de estudiantes por provincias y años.
+* El análisis que se realizó mostró varios hallazgos como se muestran en cada gráfica, así hubo variabilidad significativa en los patrones educativos entre provincias.
+
+
 **6.	BIBLIOGRAFÍA**
 
-McKinney, W. (2012). Python for data analysis. O'Reilly Media, Inc.
-Castro Quintero, N. J. (2017). Introducción a data science con Python
-Alberola Oltra, J. M. (2021). Matplotlib.
-Esnaola, L. (2022). Experiencia de uso de Google Colaboratory en Sistemas Inteligentes.
-Elizalde Solano, R. R. (2024). Herramientas para inteligencia artificial: Guía didáctica. Facultad de Ingenierías y Arquitectura, Universidad Técnica Particular de Loja.
+* McKinney, W. (2012). Python for data analysis. O'Reilly Media, Inc.
+* Castro Quintero, N. J. (2017). Introducción a data science con Python
+* Alberola Oltra, J. M. (2021). Matplotlib.
+* Esnaola, L. (2022). Experiencia de uso de Google Colaboratory en Sistemas Inteligentes.
+* Elizalde Solano, R. R. (2024). Herramientas para inteligencia artificial: Guía didáctica. Facultad de Ingenierías y Arquitectura, Universidad Técnica Particular de Loja.
 
